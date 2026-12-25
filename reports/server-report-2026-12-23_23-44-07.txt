@@ -1,0 +1,7 @@
+===== Server Report =====
+Hostname: DESKTOP-16LGEBH
+Username: sadaf
+Uptime:  23:44:07 up  3:18,  1 user,  load average: 0.03, 0.06, 0.02
+Memory: Mem:           3.8Gi       438Mi       3.3Gi       4.1Mi       171Mi       3.3Gi
+Disk: Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.9G  954G   1% /
